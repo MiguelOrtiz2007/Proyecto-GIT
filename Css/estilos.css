@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background: linear-gradient(to right,blue,blueviolet);
+    margin:0;
+    padding: 0;
+}
+
+h1{
+    color: black;
+    margin-top: 40px;
+}
+
+nav a{
+    text-decoration: none;
+    margin: 10px;
+    color: blue;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: blueviolet;
+}
+
+nav a:hover{
+    background-color: blue;
+    color: white;
+}
