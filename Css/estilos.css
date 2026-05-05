@@ -28,3 +28,44 @@ nav a:hover{
     background-color: blue;
     color: white;
 }
+
+.contenedor{
+    background-color: white;
+    width: 30px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgb(red, green, blue);
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario label{
+    text-align: left;
+    font-weight: bold;
+}
+
+.formulario input{
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.formulario button{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: rgb(30, 121, 206);
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.formulario button:hover{
+    background-color: rgb(0, 81, 255);
+}
